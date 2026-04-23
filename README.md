@@ -1,3 +1,5 @@
+Flutter Clean Architecture template with Riverpod and SQLite, showcasing scalable structure, clean separation, and CRUD operations for maintainable apps.
+
 # sql_clean_architecture
 
 A new Flutter project.
